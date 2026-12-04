@@ -1,0 +1,152 @@
+{
+  "trained_at": "2026-12-04T18:17:20+00:00",
+  "sklearn_version": "1.9.1",
+  "n_train": 220,
+  "n_test": 56,
+  "test_negatives": 8,
+  "best_C": 0.1,
+  "threshold": 0.5814246519006709,
+  "age_sd_years": 7.958460075721905,
+  "cv": {
+    "roc_auc_mean": 0.9315789473684211,
+    "roc_auc_std": 0.028640048626867556
+  },
+  "test_at_tuned_threshold": {
+    "accuracy": 0.8392857142857143,
+    "precision": 1.0,
+    "recall_sensitivity": 0.8125,
+    "specificity": 1.0,
+    "f1": 0.896551724137931,
+    "roc_auc": 0.9713541666666667,
+    "pr_auc": 0.995539024223113,
+    "tn": 8,
+    "fp": 0,
+    "fn": 9,
+    "tp": 39
+  },
+  "test_at_0.5": {
+    "accuracy": 0.875,
+    "precision": 1.0,
+    "recall_sensitivity": 0.8541666666666666,
+    "specificity": 1.0,
+    "f1": 0.9213483146067416,
+    "roc_auc": 0.9713541666666667,
+    "pr_auc": 0.995539024223113,
+    "tn": 8,
+    "fp": 0,
+    "fn": 7,
+    "tp": 41
+  },
+  "baseline_majority_class": {
+    "accuracy": 0.8571428571428571,
+    "specificity": 0.0,
+    "roc_auc": 0.5
+  },
+  "coefficients": [
+    {
+      "feature": "allergy",
+      "feature_group": "clinical_history",
+      "coefficient": 0.8285191042765909,
+      "odds_ratio": 2.289925087792233,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "alcohol_consuming",
+      "feature_group": "lifestyle",
+      "coefficient": 0.6914540119126847,
+      "odds_ratio": 1.9966165279082282,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "chronic_disease",
+      "feature_group": "clinical_history",
+      "coefficient": 0.6875192779732426,
+      "odds_ratio": 1.9887758087795668,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "peer_pressure",
+      "feature_group": "lifestyle",
+      "coefficient": 0.6121910060201744,
+      "odds_ratio": 1.8444682157863685,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "swallowing_difficulty",
+      "feature_group": "symptom",
+      "coefficient": 0.6084945142049952,
+      "odds_ratio": 1.8376627400652028,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "fatigue",
+      "feature_group": "symptom",
+      "coefficient": 0.5938037719951049,
+      "odds_ratio": 1.8108634432416497,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "yellow_fingers",
+      "feature_group": "symptom",
+      "coefficient": 0.5355268643203943,
+      "odds_ratio": 1.708348072835474,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "anxiety",
+      "feature_group": "clinical_history",
+      "coefficient": 0.4810417764073333,
+      "odds_ratio": 1.6177588676434302,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "coughing",
+      "feature_group": "symptom",
+      "coefficient": 0.4496197867019375,
+      "odds_ratio": 1.5677160056866586,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "wheezing",
+      "feature_group": "symptom",
+      "coefficient": 0.4079945400053165,
+      "odds_ratio": 1.5037989504134222,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "chest_pain",
+      "feature_group": "symptom",
+      "coefficient": 0.3702026847499247,
+      "odds_ratio": 1.448028078130935,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "shortness_of_breath",
+      "feature_group": "symptom",
+      "coefficient": 0.27490676517764423,
+      "odds_ratio": 1.316407934085971,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "smoking",
+      "feature_group": "lifestyle",
+      "coefficient": 0.21898919783078713,
+      "odds_ratio": 1.2448178298820665,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "age",
+      "feature_group": "demographic",
+      "coefficient": 0.12605539428798074,
+      "odds_ratio": 1.1343450027764261,
+      "direction": "raises risk"
+    },
+    {
+      "feature": "gender_male",
+      "feature_group": "demographic",
+      "coefficient": 0.03744203309842167,
+      "odds_ratio": 1.0381518168934192,
+      "direction": "raises risk"
+    }
+  ]
+}

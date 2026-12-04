@@ -1,0 +1,12 @@
+{
+  "rows_raw": 309,
+  "null_cells_raw": 0,
+  "rows_invalid_dropped": 0,
+  "rows_duplicate_dropped": 33,
+  "rows_clean": 276,
+  "positives": 238,
+  "negatives": 38,
+  "prevalence": 0.8623,
+  "source": "survey lung cancer.csv",
+  "synthetic": false
+}
